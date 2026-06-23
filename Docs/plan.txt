@@ -1,0 +1,17 @@
+/plan Read the high-level requirements document from @Docs/high-level-requirements.md and create a plan divided into tasks to implement the requirements.
+
+Implement the "Requirements" section only at this point.
+
+Use the following requirements:
+- Persistence for this project will be using SQLite as it's database. Create the database and the needed infrastructure.
+- Create users management - tables for holding user information (Name, Username, Password) - insert a sample user (Name: Ophir, Username: Ophir, Password: 123456). Create a login endpoint using FastEndpoints framework user validation service.
+- The "Get" and "Set" endpoints described in the requirements document should validate the user token.
+- There could be infinite number of columns and rows for the table.
+- A user table should be managed by a class object allowing setting and getting specific cell values.
+  - A cell should have a type represented by an Enum.
+  - Cell can be a number.
+  - Cell can be a ref type - manage cell refs using Dictionary structure that holds the cells referencing this cell.
+  - Cell can be a formula - get operation for a formula cell should get the values for all fields referenced in the formula, get their values (note that other fields might also reference other cells or formulas) and return the calculated value. Note that the formula can also contain numbers.
+  - When calculating the formula keep track using a HashSet of visited fields to make sure that a visited field is not being accessed more than once - preventing an infinite loop.
+  - Persist the data structure into the SQLite database. 
+- Use in-memory caching to hold the table information. 

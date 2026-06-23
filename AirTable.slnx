@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AirTable.API/AirTable.API.csproj" />
+    <Project Path="src/AirTable.Application/AirTable.Application.csproj" />
+    <Project Path="src/AirTable.Domain/AirTable.Domain.csproj" />
+    <Project Path="src/AirTable.Infrastructure/AirTable.Infrastructure.csproj" />
+    <Project Path="src/AirTable.Interfaces/AirTable.Interfaces.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AEye.Tests/AEye.Tests.csproj" />
+  </Folder>
+</Solution>
